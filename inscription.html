@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inscription | Pol-eat-heck</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="top"><a class="logo" href="index.html">Pol<span>eat</span>heck</a>
+        <nav><a href="index.html">Menu</a><a href="connexion.html">Connexion</a></nav>
+    </header>
+    <main class="narrow">
+        <p class="eyebrow">Bienvenue</p>
+        <h1>Créer un compte</h1>
+        <form id="registerForm" class="panel"><label>Nom d'utilisateur<input name="username" required
+                    minlength="3"></label><button class="btn" type="submit">Créer mon compte</button>
+            <p id="message" class="message"></p>
+        </form>
+        <p class="muted">Selon le fonctionnement du Back-End, un mot de passe pourra être généré et affiché lors de la
+            création.</p>
+    </main>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>

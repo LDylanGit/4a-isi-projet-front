@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pol-eat-heck | Menu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="top"><a class="logo" href="index.html">Pol<span>eat</span>heck</a>
+        <nav><a href="index.html">Menu</a><a href="commandes.html">Mes commandes</a><a
+                href="admin.html">Administration</a><a href="connexion.html" id="loginLink">Connexion</a></nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div>
+                <p class="eyebrow">La pause déjeuner, simplement</p>
+                <h1>Bien manger,<br>sans prise de tête.</h1>
+                <p>Découvrez les produits et menus proposés cette semaine.</p><a class="btn" href="#catalogue">Voir le
+                    menu</a>
+            </div>
+            <div class="hero-art">🥗<span>Frais &amp; local</span></div>
+        </section>
+        <section id="catalogue">
+            <div class="section-title">
+                <div>
+                    <p class="eyebrow">À découvrir</p>
+                    <h2>Le menu</h2>
+                </div>
+                <p class="muted">Réservez à l'avance vos repas.</p>
+            </div>
+            <div id="products" class="cards"></div>
+        </section>
+    </main>
+    <footer>Pol-eat-heck · Projet universitaire</footer>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
