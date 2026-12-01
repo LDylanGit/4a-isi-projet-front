@@ -1,4 +1,4 @@
-// Point d'entrée des appels API. À ajuster lorsque les routes FastAPI sont fixées.
+// Adapter plus tard selon le back-end et l'api
 const API_URL = "http://localhost:8000";
 
 const demoProducts = [
@@ -65,7 +65,7 @@ async function apiRequest(path, options = {}) {
     return response.json();
 }
 
-// Mode démo local pour pouvoir travailler avant la disponibilité du Back-End.
+// Mode démo local temporaire, modifier avec le back-end
 async function getProducts() {
     try {
         return await apiRequest("/products");
