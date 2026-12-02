@@ -19,6 +19,8 @@ GET /orders
 POST /auth/login
 POST /users
 
-- gestion de compte
-- authentification et gestion des rôles
-- gestion des menus, date de disponibilité, fermeture, blocage utilisateur
+- administration des produits (en cours)
+- modification et suppression des produits
+- gestion des menus
+- gestion des fermetures et des disponibilités
+- gestion des rôles utilisateurs
